@@ -7,7 +7,7 @@ Endless Nightfall
 arcade-style shooter
 
 **Platform:**  
-Itch.IO
+PC
 
 **Target Audience:**  
 Teens to early 20s who grew up playing Call of Duty Zombies.

@@ -9,3 +9,9 @@ The player begins the game by spawning into the world, starting the first round,
 ![GDC2_ObsticalFlowChart drawio](https://github.com/user-attachments/assets/de9e1293-a446-4b35-8029-9779ad83dcbd)
 
 In addition to dodging obstacles in the game world, the player must maintain a safe distance from enemies. If an enemy gets close enough to attack, it will inflict damage on the player.
+
+
+
+# Feedback Flowchart
+![GDC2_FeedbackFlowChart drawio](https://github.com/user-attachments/assets/4f746bce-983a-4046-997e-37b0898d227c)
+

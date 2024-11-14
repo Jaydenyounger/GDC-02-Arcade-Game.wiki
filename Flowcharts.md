@@ -15,3 +15,8 @@ In addition to dodging obstacles in the game world, the player must maintain a s
 # Feedback Flowchart
 ![GDC2_FeedbackFlowChart drawio](https://github.com/user-attachments/assets/4f746bce-983a-4046-997e-37b0898d227c)
 
+When the player fires a weapon, Initiates with gunfire sound and muzzle flash effects followed by damage visual and sound effects when the projectile hits.
+
+If the enemy dies, death visuals and sound effects play.
+
+When the enemy attacks, triggering zombie sounds and hit effects.
